@@ -1,0 +1,10 @@
+fake_robot:
+  ros__parameters:
+    robot_name: "AlphaBot"
+    publish_rate: 1.0
+    battery_drain_per_sec: 2.0
+    low_battery_threshold: 20.0
+
+monitor:
+  ros__parameters:
+    low_battery_threshold: 20.0
