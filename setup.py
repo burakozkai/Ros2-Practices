@@ -26,6 +26,8 @@ setup(
         'console_scripts': [
             'fake_robot = m_communication.fake_robot:main',
             'monitor = m_communication.monitor:main',
+            'countdown_server = m_communication.countdown_server:main',
+            'countdown_client = m_communication.countdown_client:main',
         ],
     },
 )
