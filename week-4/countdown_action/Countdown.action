@@ -1,0 +1,6 @@
+int32 start_from
+---
+bool finished
+int32 steps_done
+---
+int32 current
